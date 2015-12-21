@@ -1,4 +1,4 @@
 Welcome to the textdungeon wiki!
 
 
-[[see Overview page|overview]]
+[[See Overview Page|overview]]
