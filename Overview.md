@@ -1,7 +1,7 @@
 Welcome to the textdungeon wiki!
 
 
-"Symbol","Name","Weight","Attack"
+``"Symbol","Name","Weight","Attack"
 "s","sword",1.0,"slice"
 "a","axe",1.0,"slice"
 "h","hammer",1.0,"slam"
@@ -11,7 +11,7 @@ Welcome to the textdungeon wiki!
 "c","crossbow",2.0,"flame arrows"
 "s","staff",3.0,"frost nova"
 "w","wand",1.5,"shadowbolt"
-"n","net",2.0,"trap"
+"n","net",2.0,"trap"``
 
 
 ------------armor-------------
