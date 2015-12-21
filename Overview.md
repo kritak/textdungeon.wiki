@@ -1,5 +1,6 @@
-Welcome to the textdungeon wiki!
+# Weapons
 
+[[see weapon page|weapons]]
 
 ``"Symbol","Name","Weight","Attack"
 "s","sword",1.0,"slice"
@@ -57,7 +58,6 @@ Rogue - Melee // dualwield // Agi > Agility // Backstab, Sap(stun an enemy), mul
 
 ``Mage - Ranged // caster, closecombat(sword +wand) // Int > Intelligence // Firebolt, Frostnova(a chance to freeze), Arcane_missle
 Warlock - Ranged // caster, longrange(staff) // Int > Intellifence // Chaosbolt, Summon_minions (a demon, or hellhound), Curse (more damage, less def...)``
-
 
 
 
