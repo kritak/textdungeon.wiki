@@ -64,7 +64,7 @@ Warlock - Ranged // caster, longrange(staff) // Int > Intellifence // Chaosbolt,
 
 
 
-
+[[see Home page|home]]
 
 
 
