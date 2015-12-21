@@ -18,7 +18,6 @@ Welcome to the textdungeon wiki!
 
 
 ``"Symbol","Name","Weight","Armor"
-
 "c","cloth",0.5,2          >>> random in dungeon
 "l","leather",1,4          >>> random in dungeon
 "m","mail",2.5,7           >>> random in dungeon
@@ -42,7 +41,6 @@ Welcome to the textdungeon wiki!
 -----------hero class-------------
 
 ``"Class","Combat","Fightingoptions","Main_stat","Abilitys"
-
 Warrior - Melee // 1h with shield , dualwield, 2h // Str > Strength // Shieldbash, Charge, Heroic_strike
 Paladin - Melee // 2h // Str > Strength // Seal(enemy cant heal or flee), bubble(invulnerable for 1 round), divine storm
 Gladiator - Melee // 2h + net, dualwield '''``
@@ -50,14 +48,8 @@ Gladiator - Melee // 2h + net, dualwield '''``
 
 
 
-
-
-
-
-
 ``Hunter - Ranged // bow , crossbow , dualwield // Agi > Agility // Multishot,Trapper(for example frost traps to slow or poison traps), Explosive_shot
 Rogue - Melee // dualwield // Agi > Agility // Backstab, Sap(stun an enemy), multilate(hits with both weapons double damage)``
-
 
 
 
