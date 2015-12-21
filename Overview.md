@@ -14,8 +14,9 @@
 "w","wand",1.5,"shadowbolt"
 "n","net",2.0,"trap"``
 
-
-------------armor-------------
+# Armor
+ 
+[[see armor page|armor]]
 
 
 ``"Symbol","Name","Weight","Armor"
